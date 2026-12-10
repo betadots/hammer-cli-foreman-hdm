@@ -1,0 +1,14 @@
+# Ruby
+Gemfile.lock
+Gemfile.local
+Gemfile.local.rb
+vendor
+.vendor
+.bundle
+
+# Editors
+.vscode
+
+# Locale files
+locale/*/*.edit.po
+locale/*/*.po.time_stamp

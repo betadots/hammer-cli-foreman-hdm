@@ -1,0 +1,42 @@
+inherit_gem:
+  theforeman-rubocop:
+    - strictest.yml
+
+AllCops:
+  TargetRubyVersion: 2.7
+
+Layout/LineLength:
+  Enabled: false
+
+Style/HashSyntax:
+  EnforcedStyle: no_mixed_keys
+
+Style/SymbolArray:
+  EnforcedStyle: brackets
+
+Style/GuardClause:
+  Enabled: false
+
+Style/StringLiterals:
+  Enabled: false
+
+Style/FrozenStringLiteralComment:
+  Enabled: false
+
+Style/IfUnlessModifier:
+  Enabled: false
+
+Metrics:
+  Enabled: false
+
+Style/MixinUsage:
+  Enabled: false
+
+Lint/DuplicateBranch:
+  Enabled: false
+
+Layout/EmptyLines:
+  Enabled: false
+
+Lint/MissingSuper:
+  Enabled: false
