@@ -1,7 +1,7 @@
 # Hammer CLI Foreman HDM
 
 [![License](https://img.shields.io/github/license/betadots/hammer-cli-foreman-hdm.svg)](https://github.com/betadots/hammer-cli-foreman-hdm/blob/main/LICENSE)
-[![Test](https://github.com/betadots/hammer-cli-foreman-hdm/actions/workflows/test.yml/badge.svg)](https://github.com/betadots/hammer-cli-foreman-hdm/actions/workflows/test.yml)
+[![CI](https://github.com/betadots/hammer-cli-foreman-hdm/actions/workflows/ci.yml/badge.svg)](https://github.com/betadots/hammer-cli-foreman-hdm/actions/workflows/ci.yml)
 [![Release](https://github.com/betadots/hammer-cli-foreman-hdm/actions/workflows/release.yml/badge.svg)](https://github.com/betadots/hammer-cli-foreman-hdm/actions/workflows/release.yml)
 [![RubyGem Version](https://img.shields.io/gem/v/hammer-cli-foreman-hdm.svg)](https://rubygems.org/gems/hammer-cli-foreman-hdm)
 [![RubyGem Downloads](https://img.shields.io/gem/dt/hammer-cli-foreman-hdm.svg)](https://rubygems.org/gems/hammer-cli-foreman-hdm)
